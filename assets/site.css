@@ -137,3 +137,30 @@ dd{margin:0;font-weight:500}
 .lang{color:#0277bd;border-color:#0277bd}
 .lang:hover{background:#e6f4fb}
 .skip:focus{background:#0277bd;color:#fff}
+/* 레이아웃 정리: 사진 좌우 끝까지, 메뉴와 본문 정렬 통일, 모바일 대응 */
+.nav{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.nav .wrap{padding:10px 0}
+.photo-hero{width:100vw;max-width:none;margin:32px 0 0;margin-left:calc(50% - 50vw);height:clamp(260px,36vw,560px)}
+.photo-hero img{object-position:50% 40%}
+@media(min-width:1600px){.photo-hero img{object-position:50% 35%}}
+@media(max-width:760px){
+ .nav .wrap{padding:8px 0;gap:4px 12px}
+ .nav nav{order:3;width:100%;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+ .nav nav::-webkit-scrollbar{display:none}
+ .nav ul{flex-wrap:nowrap;gap:0 16px;white-space:nowrap}
+ .nav ul a{padding:6px 0}
+ .lang{position:static;margin-left:auto}
+ .nav .wrap{position:static}
+ .hero h1{font-size:clamp(30px,8.5vw,40px)}
+ .lede,.lede2{font-size:16.5px}
+ .today{padding:16px}
+ .btns .btn{flex:1 1 auto;justify-content:center}
+ .photo-hero{height:clamp(220px,62vw,360px);margin-top:24px}
+ .band{padding-block:clamp(28px,7vw,48px)}
+ .pt{font-size:clamp(26px,7.5vw,34px)}
+ h2{font-size:clamp(22px,6vw,28px)}
+ .answer{font-size:17px}
+ dl{grid-template-columns:minmax(0,1fr);gap:2px 0}
+ dd{margin-bottom:10px}
+}
+@media(max-width:400px){.logo{font-size:16px}.mark{width:30px;height:30px}}
