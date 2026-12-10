@@ -167,3 +167,7 @@ dd{margin:0;font-weight:500}
 /* 약국 사진: 자르지 않고 바닥까지 전체 표시 (사용자 요청) */
 .photo-hero{height:auto!important;overflow:visible}
 .photo-hero img{height:auto;object-fit:initial}
+/* 약국 사진 크기 줄임: 가운데 정렬, 잘림 없이 전체 표시 (사용자 요청) */
+.photo-hero{width:100%!important;max-width:900px;margin:36px auto 0!important;border-top:0;border-radius:16px 16px 0 0;overflow:hidden!important;box-shadow:0 -2px 0 4px rgba(255,255,255,.12)}
+.photo-hero img{width:100%;height:auto;display:block}
+@media(max-width:760px){.photo-hero{margin-top:24px!important;border-radius:12px 12px 0 0}}
