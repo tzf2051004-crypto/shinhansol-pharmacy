@@ -15,4 +15,4 @@
 - [서비스](https://tzf2051004-crypto.github.io/shinhansol-pharmacy/services/)
 - [약사 소개](https://tzf2051004-crypto.github.io/shinhansol-pharmacy/pharmacist/)
 - [자주 묻는 질문](https://tzf2051004-crypto.github.io/shinhansol-pharmacy/faq/)
-- [English](https://tzf2051004-crypto.github.io/shinhansol-pharmacy/en/)
+- [English version](https://tzf2051004-crypto.github.io/shinhansol-pharmacy/en/) (모든 페이지를 영어로 제공)

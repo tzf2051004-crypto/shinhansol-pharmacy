@@ -193,3 +193,4 @@ dd{margin:0;font-weight:500}
 .nav ul li{flex:0 0 auto}
 .nav ul a{white-space:nowrap}
 @media(max-width:760px){.nav nav{-webkit-overflow-scrolling:touch}.nav ul{width:max-content}}
+@media(max-width:520px){.nav .logo .wp{display:none}}
