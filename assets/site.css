@@ -171,3 +171,21 @@ dd{margin:0;font-weight:500}
 .photo-hero{width:100%!important;max-width:900px;margin:36px auto 0!important;border-top:0;border-radius:16px 16px 0 0;overflow:hidden!important;box-shadow:0 -2px 0 4px rgba(255,255,255,.12)}
 .photo-hero img{width:100%;height:auto;display:block}
 @media(max-width:760px){.photo-hero{margin-top:24px!important;border-radius:12px 12px 0 0}}
+/* 어린이·청소년 영양 상담 강조 */
+.badges{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.badges li{background:#fff;color:var(--gd);border-radius:99px;padding:6px 14px;font-size:14.5px;font-weight:700}
+.badges li:first-child{background:var(--sun);color:#3a2a00}
+.kids{background:light-dark(#fff8e1,#1f1a0a)}
+.kgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px 48px;align-items:center}
+.kphoto{margin:0}
+.kphoto img{display:block;width:100%;height:auto;border-radius:16px}
+.kphoto figcaption{font-size:14px;color:var(--mute);margin-top:6px;text-align:center}
+.kpoints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 20px}
+.kpoints>div{background:var(--card);border-radius:14px;padding:18px;border:1px solid light-dark(#f1e2a8,#3a3115)}
+.kpoints h3{font-size:17px;color:var(--g2)}
+.kpoints p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.kpri{background:var(--g);color:#fff!important}
+.ksec{border:1.5px solid var(--g2);color:var(--g2)}
+.hl{background:light-dark(#fff8e1,#1f1a0a);border-left:4px solid var(--sun);padding:12px 16px;border-radius:8px;font-weight:500;margin:0 0 18px}
+@media(max-width:900px){.kpoints{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.kgrid{grid-template-columns:minmax(0,1fr)}.kphoto{max-width:220px;margin:0 auto}.kbtns .btn{white-space:normal;text-align:center}}
