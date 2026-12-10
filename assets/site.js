@@ -10,12 +10,12 @@ const hoursOn=t=>{const w=t.getDay(),h=days[w];if(!h||isHol(t))return null;
   return h};
 const now=new Date(),d=now.getDay(),mins=now.getHours()*60+now.getMinutes(),h=hoursOn(now);
 document.querySelectorAll(".hrs tr").forEach(r=>{if(+r.dataset.d===d)r.classList.add("now")});
-const next=()=>{for(let k=1;k<=21;k++){const t=new Date(now.getFullYear(),now.getMonth(),now.getDate()+k),x=hoursOn(t);if(x)return (k===1?"내일":(t.getMonth()+1)+"월 "+t.getDate()+"일 "+names[t.getDay()])+" "+fmt(x[0])+"에 문을 엽니다."}return""};
-const why=()=>isHol(now)?"오늘은 공휴일 휴무입니다. ":(d===6&&!h?"오늘은 둘째·넷째 토요일 휴무입니다. ":"");
+const next=()=>{for(let k=1;k<=21;k++){const t=new Date(now.getFullYear(),now.getMonth(),now.getDate()+k),x=hoursOn(t);if(x)return (k===1?"내일":(t.getMonth()+1)+"월 "+t.getDate()+"일 "+names[t.getDay()])+" "+fmt(x[0])+"에 문 열어요."}return""};
+const why=()=>isHol(now)?"오늘은 공휴일이라 쉬어요. ":(d===6&&!h?"오늘은 둘째·넷째 토요일이라 쉬어요. ":"");
 document.querySelectorAll("[data-today]").forEach(box=>{
 const st=box.querySelector("[data-state]"),sub=box.querySelector("[data-sub]");
-if(h&&mins>=h[0]&&mins<h[1]){box.classList.add("open");st.textContent="지금 영업 중";sub.textContent="오늘 "+fmt(h[1])+"까지 문을 엽니다."}
-else if(h&&mins<h[0]){st.textContent="곧 문을 엽니다";sub.textContent="오늘 "+fmt(h[0])+"에 문을 엽니다."}
-else{st.textContent=h||d===0?"지금은 영업시간이 아닙니다":"오늘은 쉬는 날입니다";sub.textContent=why()+next()}
+if(h&&mins>=h[0]&&mins<h[1]){box.classList.add("open");st.textContent="지금 문 열었어요";sub.textContent="오늘 "+fmt(h[1])+"까지 열어요."}
+else if(h&&mins<h[0]){st.textContent="곧 문 열어요";sub.textContent="오늘 "+fmt(h[0])+"에 문 열어요."}
+else{st.textContent=h||d===0?"지금은 문 닫았어요":"오늘은 쉬는 날이에요";sub.textContent=why()+next()}
 });
 }
